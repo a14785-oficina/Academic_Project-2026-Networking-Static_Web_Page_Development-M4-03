@@ -19,4 +19,4 @@ Microsite estático sobre a Web Summit 2026, criado como projeto escolar.
 ## Ligações
 
 - Repositório GitHub: https://github.com/a14785-oficina/OFICINA-2I-REDES-M4-Microsite_Web_Summit
-- Website publicado: https://a14785-oficina.github.io/OFICINA-2I-REDES-M4-Microsite_Web_Summit/
+- Website publicado: [https://a14785-oficina.github.io/OFICINA-2I-REDES-M4-Microsite_Web_Summit/](https://a14785-oficina.github.io/Academic_Project-2026-Networking-Static_Web_Page_Development-M4-03/)
